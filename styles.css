@@ -1,0 +1,38 @@
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+background-color: #f1d6e7;
+}
+#search {
+margin-bottom: 20px;
+padding: 10px;
+width: 100%;
+max-width: 300px;
+}
+#product-list {
+display: flex;
+flex-wrap: wrap;
+}
+.product {
+border: 2px solid #ff009d;
+padding: 10px;
+margin: 10px;
+width: calc(23%- 20px);
+box-sizing: border-box;
+background-color: #ffffff;
+}
+.product img {
+max-width: 300px;
+align-items: center;
+}
+.star {
+font-size: 20px;
+cursor: pointer;
+color: #ddd;
+}
+.star.filled {
+color:gold;
+}
+.rating {
+margin-bottom: 10px;
+}

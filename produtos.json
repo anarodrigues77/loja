@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nome": "Disney Princess: Enchanted Journey",
+        "descricao": "-",
+        "preco": 300.00,
+        "imagem": "produto1.webp"
+    },
+    {
+        "id": 2,
+        "nome": "Meninas Super Poderosas",
+        "descricao": "-",
+        "preco": 270.00,
+        "imagem": "produto2.jpg"
+    },
+    {
+        "id": 3,
+        "nome": "Winx Club",
+        "descricao": "-",
+        "preco": 199.00,
+        "imagem": "produto3.jpg"
+    },
+    {
+        "id": 4,
+        "nome": "Hello Kitty Roller Rescue",
+        "descricao": "-",
+        "preco": 250.00,
+        "imagem": "produto4.jpg"
+    },
+    {
+        "id": 5,
+        "nome": "JOGO PS2 THE SWEET DREAMS GAME",
+        "descricao": "-",
+        "preco": 290.00,
+        "imagem": "produto5.webp"
+    }
+]
